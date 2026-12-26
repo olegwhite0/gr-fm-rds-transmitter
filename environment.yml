@@ -1,0 +1,12 @@
+name: radioconda
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - gnuradio
+  - numpy
+  - soapy
+  - pyqt5
+  # gnuradio-rds is NOT in conda-forge. Install after conda env creation:
+  #   git clone https://github.com/ryanvolz/gnuradio-rds.git
+  #   cd gnuradio-rds && pip install -e .

@@ -1,0 +1,6 @@
+numpy>=2.0
+soapy
+pyqt5
+# gnuradio-rds (not on PyPI, install from source):
+#   git clone https://github.com/ryanvolz/gnuradio-rds.git
+#   cd gnuradio-rds && pip install -e .
