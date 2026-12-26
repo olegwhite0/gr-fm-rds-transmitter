@@ -77,6 +77,8 @@ Produces `fm_out_test.bin` (complex64 @ 8 MHz) — verify with `measure_quality.
 
 ## Flowgraph overview
 
+![FM + RDS TX flowgraph](flowgraph.png)
+
 ```
 source.wav (44.1k stereo)
   └─→ rational_resampler (160/147) → 48 kHz
