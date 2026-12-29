@@ -119,7 +119,7 @@ blocks:
     coordinate: [1104, 8.0]
     rotation: 0
     state: enabled
-- name: variable_qtgui_label_0
+- name: variable_qtgui_label_0_0
   id: variable_qtgui_label
   parameters:
     comment: ''
@@ -132,7 +132,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1704, 60.0]
+    coordinate: [1648, 60.0]
     rotation: 0
     state: enabled
 - name: analog_fm_preemph_0
@@ -150,7 +150,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [424, 736.0]
+    coordinate: [432, 700.0]
     rotation: 0
     state: enabled
 - name: analog_fm_preemph_0_0
@@ -191,7 +191,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [200, 504.0]
+    coordinate: [72, 496.0]
     rotation: 0
     state: enabled
 - name: blocks_complex_to_imag_0
@@ -223,7 +223,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [592, 552.0]
+    coordinate: [1072, 548.0]
     rotation: 0
     state: enabled
 - name: blocks_complex_to_imag_0_0_0
@@ -239,7 +239,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [592, 472.0]
+    coordinate: [704, 432.0]
     rotation: 0
     state: enabled
 - name: blocks_multiply_const_vxx_0
@@ -257,7 +257,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [696, 616.0]
+    coordinate: [888, 644.0]
     rotation: 0
     state: enabled
 - name: blocks_multiply_const_vxx_1
@@ -275,7 +275,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [776, 464.0]
+    coordinate: [976, 452.0]
     rotation: 0
     state: enabled
 - name: blocks_multiply_xx_0
@@ -293,7 +293,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [456, 536.0]
+    coordinate: [448, 532.0]
     rotation: 0
     state: enabled
 - name: blocks_multiply_xx_1
@@ -311,7 +311,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [456, 456.0]
+    coordinate: [536, 412.0]
     rotation: 0
     state: enabled
 - name: blocks_wavfile_source_0
@@ -350,7 +350,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [304, 360.0]
+    coordinate: [272, 272.0]
     rotation: 0
     state: true
 - name: epy_block_0
@@ -398,7 +398,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [936, 736.0]
+    coordinate: [1040, 740.0]
     rotation: 0
     state: enabled
 - name: gr_add_xx_1
@@ -465,7 +465,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [712, 256.0]
+    coordinate: [728, 172.0]
     rotation: 180
     state: enabled
 - name: gr_multiply_xx_0
@@ -483,7 +483,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1088, 408.0]
+    coordinate: [1264, 420.0]
     rotation: 0
     state: enabled
 - name: gr_multiply_xx_1
@@ -501,7 +501,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1264, 640.0]
+    coordinate: [1328, 636.0]
     rotation: 0
     state: enabled
 - name: gr_sub_xx_0
@@ -519,7 +519,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [912, 904.0]
+    coordinate: [968, 908.0]
     rotation: 0
     state: enabled
 - name: gr_unpack_k_bits_bb_0
@@ -535,7 +535,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [304, 304.0]
+    coordinate: [304, 204.0]
     rotation: 180
     state: enabled
 - name: import_0
@@ -596,7 +596,27 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1104, 896.0]
+    coordinate: [1168, 880.0]
+    rotation: 0
+    state: enabled
+- name: network_socket_pdu_0
+  id: network_socket_pdu
+  parameters:
+    affinity: ''
+    alias: ''
+    comment: ''
+    host: ''
+    maxoutbuf: '0'
+    minoutbuf: '0'
+    mtu: '10000'
+    port: '52001'
+    tcp_no_delay: 'False'
+    type: TCP_SERVER
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate: [640, 1428.0]
     rotation: 0
     state: enabled
 - name: rational_resampler_xxx_0
@@ -616,7 +636,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [616, 728.0]
+    coordinate: [656, 728.0]
     rotation: 0
     state: enabled
 - name: rational_resampler_xxx_0_0
@@ -636,7 +656,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [616, 968.0]
+    coordinate: [632, 904.0]
     rotation: 0
     state: enabled
 - name: rational_resampler_xxx_1
@@ -677,7 +697,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [192, 720.0]
+    coordinate: [168, 744.0]
     rotation: 0
     state: enabled
 - name: rational_resampler_xxx_2_0
@@ -698,7 +718,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [368, 1024.0]
+    coordinate: [240, 1208.0]
     rotation: 0
     state: enabled
 - name: rds_encoder_0
@@ -706,7 +726,7 @@ blocks:
   parameters:
     af1: 89.8e6
     affinity: ''
-    alias: ''
+    alias: rds
     comment: 'RDS data. Editable: radiotext (text), pty (msg type), ms, af1, tp.'
     max_latency: '104'
     maxoutbuf: '0'
@@ -716,11 +736,11 @@ blocks:
     pi_coverage_area: '3'
     pi_reference_number: '147'
     ps: WHITE-FM
-    pty: '31'
+    pty: '2'
     pty_locale: '0'
     radiotext: GNU Radio <3
-    ta: 'True'
-    tp: 'True'
+    ta: 'False'
+    tp: 'False'
   states:
     bus_sink: false
     bus_source: false
@@ -743,7 +763,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1128, 1392.0]
+    coordinate: [1136, 1480.0]
     rotation: 180
     state: enabled
 - name: root_raised_cosine_filter_0
@@ -766,7 +786,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [664, 320.0]
+    coordinate: [648, 232.0]
     rotation: 0
     state: enabled
 - name: soapy_hackrf_sink_0
@@ -781,7 +801,7 @@ blocks:
     dev_args: ''
     samp_rate: samp_rate
     type: fc32
-    vga: '20'
+    vga: '25'
   states:
     bus_sink: false
     bus_source: false
@@ -821,6 +841,7 @@ connections:
 - [gr_unpack_k_bits_bb_0, '0', digital_chunks_to_symbols_xx_0, '0']
 - [low_pass_filter_0_0, '0', gr_add_xx_1, '3']
 - [low_pass_filter_0_0_0, '0', gr_multiply_xx_1, '1']
+- [network_socket_pdu_0, pdus, rds_encoder_0, rds in]
 - [rational_resampler_xxx_0, '0', gr_add_xx_0, '0']
 - [rational_resampler_xxx_0, '0', gr_sub_xx_0, '0']
 - [rational_resampler_xxx_0_0, '0', gr_add_xx_0, '1']
